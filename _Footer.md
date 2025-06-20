@@ -1,1 +1,0 @@
-https://github.com/amazon-braket/amazon-braket-examples/blob/main/README.md
