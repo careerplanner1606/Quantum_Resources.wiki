@@ -2,7 +2,7 @@ Quantum computers use subatomic particles like electrons and photons as the basi
 
 Technical leaders may wonder how they can harness or utilize this faster and different computational power, which will likely change technology and even society as much or more than the semiconductor.
 
-How Does Quantum Computing Work?
+## How Does Quantum Computing Work?
 Just like their classical counterparts, quantum computers are programmable. They use the same programming languages as classical computers; several quantum languages are libraries or extensions of Python, even if the major components, such as cache or memory, of a classical computer have not been created for quantum systems.
 
 Quantum computers are fundamentally different in the way they compute. They use quantum mechanical properties to do some classes of tasks much faster than what can be done with normal computers. The world of quantum (subatomic particles) operates on very different laws and these particles behave very differently from what we see in our world. Quantum computing uses subatomic particles, such as electrons or photons. Quantum bits, or qubits, can exist in a state of superposition, where they can be in more than one state (i.e., 1 and 0) at the same time. Also, these qubits can be entangled so that they get into a quantum correlation where the act of measuring one determines the result of measuring the other.
