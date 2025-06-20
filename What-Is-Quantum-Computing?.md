@@ -18,9 +18,11 @@ Under the right conditions, qubits can be entangled, whereby the properties of t
 Intense research and development is underway to utilize the special properties of individual particle systems to construct quantum computers. Today, quantum computers are available over the cloud from multiple companies, and several industries are utilizing them to explore solving business problems.
 
 Algorithmic advancements have been going hand-in-hand with progress in quantum hardware and software. We will list out some of the key milestones below. But before that, let us briefly discuss how quantum computers work. Scientists have been developing quantum algorithms for the past four decades. These are algorithms that exploit quantum mechanical properties like superposition and entanglement to solve problems. These algorithms are then implemented in the form of quantum circuits, which are written using higher level languages often using Python libraries. These programs manipulate the qubits using microwave pulses and make measurements on the qubits to obtain desired answers. To solve business problems, it is necessary to both develop new algorithms and improve the hardware and software to be able to implement the algorithms on quantum computers.
+
 ![Untitled1](https://github.com/user-attachments/assets/9d0ca9df-7d8a-4682-8744-057fee2a64f3)
 
 
 ## Differences Between Quantum and Classical Computers
 We discussed the properties of quantum mechanics which make quantum computers work. Quantum computers manipulate quantum particles such as electrons and photons at low temperatures using microwave pulses. They are very different from classical computers.
+
 ![Untitled](https://github.com/user-attachments/assets/abc9aa86-920a-48ec-b090-b6e2c37ccfdc)
