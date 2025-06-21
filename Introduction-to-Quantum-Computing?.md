@@ -26,3 +26,8 @@ Algorithmic advancements have been going hand-in-hand with progress in quantum h
 We discussed the properties of quantum mechanics which make quantum computers work. Quantum computers manipulate quantum particles such as electrons and photons at low temperatures using microwave pulses. They are very different from classical computers.
 
 ![Untitled](https://github.com/user-attachments/assets/abc9aa86-920a-48ec-b090-b6e2c37ccfdc)
+
+## Timeline of Quantum Computing Algorithms Milestones
+Over the past few decades, several advances have been made in terms of quantum algorithms that show exponential or quadratic speedups. These algorithms have demonstrated that indeed quantum computing can solve certain problems much faster than classical computers and, in fact, they could even tackle some problems which will never be possible to implement on a classical computer.
+
+
